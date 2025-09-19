@@ -38,6 +38,8 @@ int main()
     {
         scanf("%d",&arr[i]);
     }
+    printf("got it!\n");
+    printf("-----------");
     int len = sizeof(arr)/sizeof(arr[0]);
     insertionSort(arr,len);
     printFunc(arr,len);
